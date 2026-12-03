@@ -1,0 +1,19 @@
+{
+  "scene": "office0",
+  "map": "desc_map_office0.npz",
+  "n_map": 26698,
+  "scope": "odd1000",
+  "n_frames": 1000,
+  "success_rate": 1.0,
+  "trans_mean_cm": 1.5720894649535757,
+  "trans_med_cm": 1.2568063016738609,
+  "trans_p90_cm": 2.6830947663373514,
+  "trans_max_cm": 18.525784039875973,
+  "rot_med_deg": 0.24833674206980733,
+  "timings_ms": {
+    "feat": 8.679354501509806,
+    "match": 3.538540999215911,
+    "pnp": 8.447918000456411,
+    "total": 21.559645500019542
+  }
+}

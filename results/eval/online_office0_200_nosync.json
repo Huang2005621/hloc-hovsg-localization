@@ -1,0 +1,17 @@
+{
+  "scene": "office0",
+  "map": "desc_map_office0.npz",
+  "n_map": 26698,
+  "n_frames": 200,
+  "success_rate": 1.0,
+  "trans_med_cm": 1.0997771539070507,
+  "trans_p90_cm": 2.2295213425375886,
+  "timings_ms": {
+    "decode": NaN,
+    "forward": 19.47221900081786,
+    "match": 3.2963214980554767,
+    "pnp": 9.29612649815681,
+    "total": 32.2527420012193
+  },
+  "sync": false
+}

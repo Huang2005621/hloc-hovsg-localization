@@ -1,0 +1,22 @@
+{
+ "tag": "map3d_scene_o1s10n200_ratio0.85_kp0.0_out0.0_map0.0_ctrlshuffle",
+ "mode": "map3d",
+ "map": "scene",
+ "n": 200,
+ "success": 0.0,
+ "med_cm": null,
+ "p90_cm": null,
+ "max_cm": null,
+ "med_rot": null,
+ "med_inlier": null,
+ "sem_drop": "",
+ "sem_keep": "",
+ "n_map": 26698,
+ "timings": {
+  "feat": 2.780957999675593,
+  "desc_io": 11.536008999428304,
+  "match": 5.623008501061122,
+  "pnp": 66.49442950038065,
+  "total": 93.55676799987123
+ }
+}

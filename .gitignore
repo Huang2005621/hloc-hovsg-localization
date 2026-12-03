@@ -1,0 +1,15 @@
+# 忽略大文件（点云、特征、数据集），但保留 MeshLab 可视化
+*.ply
+!results/meshlab/*.ply
+*.pcd
+*.h5
+*.pt
+*.bag
+dataset/
+datasets/
+outputs/
+# 忽略缓存
+__pycache__/
+*.pyc
+tmp/
+.DS_Store

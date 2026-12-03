@@ -1,0 +1,22 @@
+{
+ "tag": "office2_map3d_scene_o1s10n200_ratio0.85_kp0.0_out0.0_map0.0_ctrlshuffle",
+ "mode": "map3d",
+ "map": "scene",
+ "n": 200,
+ "success": 0.0,
+ "med_cm": null,
+ "p90_cm": null,
+ "max_cm": null,
+ "med_rot": null,
+ "med_inlier": null,
+ "sem_drop": "",
+ "sem_keep": "",
+ "n_map": 26101,
+ "timings": {
+  "feat": 1.8910509988927515,
+  "desc_io": 4.4922670003870735,
+  "match": 12.593441000717576,
+  "pnp": 61.71130549773807,
+  "total": 82.10336699994514
+ }
+}

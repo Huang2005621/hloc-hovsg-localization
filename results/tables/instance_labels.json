@@ -1,0 +1,3505 @@
+{
+ "instances": [
+  {
+   "id": 0,
+   "n_points": 31791,
+   "gt_label": "table",
+   "gt_purity": 0.8749646126262149,
+   "gt_dist_med": 0.005319085089654771,
+   "top3": [
+    [
+     "table",
+     0.8749646126262149
+    ],
+    [
+     "desk-organizer",
+     0.08118649932370797
+    ],
+    [
+     "tablet",
+     0.022679374665785915
+    ]
+   ],
+   "clip_label": "desk",
+   "clip_score": 0.3138006925582886
+  },
+  {
+   "id": 1,
+   "n_points": 172226,
+   "gt_label": "sofa",
+   "gt_purity": 0.9949775295251588,
+   "gt_dist_med": 0.0054598335915466995,
+   "top3": [
+    [
+     "sofa",
+     0.9949775295251588
+    ],
+    [
+     "sofa",
+     0.0017883478684983685
+    ],
+    [
+     "wall",
+     0.0014748063590863168
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.30910930037498474
+  },
+  {
+   "id": 2,
+   "n_points": 21067,
+   "gt_label": "table",
+   "gt_purity": 0.9938292115631082,
+   "gt_dist_med": 0.005471472729677576,
+   "top3": [
+    [
+     "table",
+     0.9938292115631082
+    ],
+    [
+     "wall",
+     0.006170788436891821
+    ]
+   ],
+   "clip_label": "mat",
+   "clip_score": 0.3460484743118286
+  },
+  {
+   "id": 3,
+   "n_points": 42079,
+   "gt_label": "chair",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0053767907688507645,
+   "top3": [
+    [
+     "chair",
+     1.0
+    ]
+   ],
+   "clip_label": "chair",
+   "clip_score": 0.3336462080478668
+  },
+  {
+   "id": 4,
+   "n_points": 8213,
+   "gt_label": "table",
+   "gt_purity": 0.8187020577133812,
+   "gt_dist_med": 0.00544819944064988,
+   "top3": [
+    [
+     "table",
+     0.8187020577133812
+    ],
+    [
+     "rug",
+     0.18129794228661877
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3630320429801941
+  },
+  {
+   "id": 5,
+   "n_points": 9588,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.00532625295484019,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.2827581763267517
+  },
+  {
+   "id": 6,
+   "n_points": 219,
+   "gt_label": "panel",
+   "gt_purity": 0.8904109589041096,
+   "gt_dist_med": 0.005625144319701837,
+   "top3": [
+    [
+     "panel",
+     0.8904109589041096
+    ],
+    [
+     "wall",
+     0.1095890410958904
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33888399600982666
+  },
+  {
+   "id": 7,
+   "n_points": 5064,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0053013373000958645,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.315117210149765
+  },
+  {
+   "id": 8,
+   "n_points": 208990,
+   "gt_label": "rug",
+   "gt_purity": 0.9695822766639552,
+   "gt_dist_med": 0.005491041224194867,
+   "top3": [
+    [
+     "rug",
+     0.9695822766639552
+    ],
+    [
+     "wall",
+     0.01053638930092349
+    ],
+    [
+     "table",
+     0.010493325039475573
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3415718674659729
+  },
+  {
+   "id": 9,
+   "n_points": 210453,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 0.37272455132499893,
+   "gt_dist_med": 0.005329756255549579,
+   "top3": [
+    [
+     "anonymize_picture",
+     0.37272455132499893
+    ],
+    [
+     "tv-screen",
+     0.3168831045411565
+    ],
+    [
+     "anonymize_picture",
+     0.30420568963141414
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.35132840275764465
+  },
+  {
+   "id": 10,
+   "n_points": 212604,
+   "gt_label": "sofa",
+   "gt_purity": 0.9925636394423435,
+   "gt_dist_med": 0.005337243974654418,
+   "top3": [
+    [
+     "sofa",
+     0.9925636394423435
+    ],
+    [
+     "wall",
+     0.007022445485503566
+    ],
+    [
+     "rug",
+     0.00038569358996067807
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.3239001929759979
+  },
+  {
+   "id": 11,
+   "n_points": 14711,
+   "gt_label": "wall",
+   "gt_purity": 0.9592141934606757,
+   "gt_dist_med": 0.005269906985683206,
+   "top3": [
+    [
+     "wall",
+     0.9592141934606757
+    ],
+    [
+     "wall",
+     0.04024199578546666
+    ],
+    [
+     "door",
+     0.0005438107538576575
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3333267867565155
+  },
+  {
+   "id": 12,
+   "n_points": 8800,
+   "gt_label": "bin",
+   "gt_purity": 0.9563636363636364,
+   "gt_dist_med": 0.005536813073198557,
+   "top3": [
+    [
+     "bin",
+     0.9563636363636364
+    ],
+    [
+     "wall",
+     0.023977272727272726
+    ],
+    [
+     "floor",
+     0.018522727272727274
+    ]
+   ],
+   "clip_label": "bin",
+   "clip_score": 0.3922925293445587
+  },
+  {
+   "id": 13,
+   "n_points": 792,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005222806844272621,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2985062599182129
+  },
+  {
+   "id": 14,
+   "n_points": 118048,
+   "gt_label": "blinds",
+   "gt_purity": 0.6367409867172675,
+   "gt_dist_med": 0.005555075877627564,
+   "top3": [
+    [
+     "blinds",
+     0.6367409867172675
+    ],
+    [
+     "door",
+     0.34859548658172945
+    ],
+    [
+     "wall",
+     0.013198021143941448
+    ]
+   ],
+   "clip_label": "door",
+   "clip_score": 0.3666923940181732
+  },
+  {
+   "id": 15,
+   "n_points": 12413,
+   "gt_label": "bin",
+   "gt_purity": 0.9457826472246837,
+   "gt_dist_med": 0.005406646824770863,
+   "top3": [
+    [
+     "bin",
+     0.9457826472246837
+    ],
+    [
+     "wall",
+     0.04865866430355273
+    ],
+    [
+     "floor",
+     0.0049947635543381936
+    ]
+   ],
+   "clip_label": "bin",
+   "clip_score": 0.37300288677215576
+  },
+  {
+   "id": 16,
+   "n_points": 29569,
+   "gt_label": "wall",
+   "gt_purity": 0.9772058574858805,
+   "gt_dist_med": 0.005258947270061728,
+   "top3": [
+    [
+     "wall",
+     0.9772058574858805
+    ],
+    [
+     "wall",
+     0.014914268321552978
+    ],
+    [
+     "tv-screen",
+     0.0038553890899252594
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33247271180152893
+  },
+  {
+   "id": 17,
+   "n_points": 45676,
+   "gt_label": "floor",
+   "gt_purity": 0.8893729748664506,
+   "gt_dist_med": 0.005659631535611757,
+   "top3": [
+    [
+     "floor",
+     0.8893729748664506
+    ],
+    [
+     "wall",
+     0.06152027322882914
+    ],
+    [
+     "rug",
+     0.02011997547946405
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3004904091358185
+  },
+  {
+   "id": 18,
+   "n_points": 48909,
+   "gt_label": "wall",
+   "gt_purity": 0.9734200249442843,
+   "gt_dist_med": 0.005306417030444376,
+   "top3": [
+    [
+     "wall",
+     0.9734200249442843
+    ],
+    [
+     "wall",
+     0.022572532662700116
+    ],
+    [
+     "ceiling",
+     0.0031282586027111575
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3256604075431824
+  },
+  {
+   "id": 19,
+   "n_points": 4652,
+   "gt_label": "rug",
+   "gt_purity": 0.9726999140154772,
+   "gt_dist_med": 0.00552767263280995,
+   "top3": [
+    [
+     "rug",
+     0.9726999140154772
+    ],
+    [
+     "floor",
+     0.014402407566638005
+    ],
+    [
+     "sofa",
+     0.012897678417884782
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.307236909866333
+  },
+  {
+   "id": 20,
+   "n_points": 350,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005246660220370236,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.28849825263023376
+  },
+  {
+   "id": 21,
+   "n_points": 6291,
+   "gt_label": "wall",
+   "gt_purity": 0.9559688443808615,
+   "gt_dist_med": 0.005380868051603836,
+   "top3": [
+    [
+     "wall",
+     0.9559688443808615
+    ],
+    [
+     "sofa",
+     0.03878556668256239
+    ],
+    [
+     "wall-plug",
+     0.0031791448100460975
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.30975866317749023
+  },
+  {
+   "id": 22,
+   "n_points": 10323,
+   "gt_label": "wall",
+   "gt_purity": 0.9443960089121379,
+   "gt_dist_med": 0.0052972778664246425,
+   "top3": [
+    [
+     "wall",
+     0.9443960089121379
+    ],
+    [
+     "panel",
+     0.028480092996222027
+    ],
+    [
+     "switch",
+     0.014046304368885014
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.31203365325927734
+  },
+  {
+   "id": 23,
+   "n_points": 1064,
+   "gt_label": "wall",
+   "gt_purity": 0.8627819548872181,
+   "gt_dist_med": 0.005523752916476252,
+   "top3": [
+    [
+     "wall",
+     0.8627819548872181
+    ],
+    [
+     "wall",
+     0.12218045112781954
+    ],
+    [
+     "door",
+     0.015037593984962405
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3048967123031616
+  },
+  {
+   "id": 24,
+   "n_points": 11167,
+   "gt_label": "wall",
+   "gt_purity": 0.9348974657472912,
+   "gt_dist_med": 0.005292214116745544,
+   "top3": [
+    [
+     "wall",
+     0.9348974657472912
+    ],
+    [
+     "wall",
+     0.04307334109429569
+    ],
+    [
+     "sofa",
+     0.02131279663293633
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3139375150203705
+  },
+  {
+   "id": 25,
+   "n_points": 362,
+   "gt_label": "bin",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005936268430492972,
+   "top3": [
+    [
+     "bin",
+     1.0
+    ]
+   ],
+   "clip_label": "bin",
+   "clip_score": 0.3924523591995239
+  },
+  {
+   "id": 26,
+   "n_points": 317,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005366987547030262,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3114815950393677
+  },
+  {
+   "id": 27,
+   "n_points": 1102,
+   "gt_label": "tv-screen",
+   "gt_purity": 0.6279491833030852,
+   "gt_dist_med": 0.005518952318798302,
+   "top3": [
+    [
+     "tv-screen",
+     0.6279491833030852
+    ],
+    [
+     "anonymize_picture",
+     0.19782214156079855
+    ],
+    [
+     "anonymize_picture",
+     0.17422867513611615
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.36027589440345764
+  },
+  {
+   "id": 28,
+   "n_points": 12526,
+   "gt_label": "wall",
+   "gt_purity": 0.9781254989621587,
+   "gt_dist_med": 0.00524508723305892,
+   "top3": [
+    [
+     "wall",
+     0.9781254989621587
+    ],
+    [
+     "clock",
+     0.019958486348395338
+    ],
+    [
+     "ceiling",
+     0.001117675235510139
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3126181662082672
+  },
+  {
+   "id": 29,
+   "n_points": 974,
+   "gt_label": "tv-screen",
+   "gt_purity": 0.6478439425051334,
+   "gt_dist_med": 0.005094771285742572,
+   "top3": [
+    [
+     "tv-screen",
+     0.6478439425051334
+    ],
+    [
+     "camera",
+     0.3521560574948665
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3501175343990326
+  },
+  {
+   "id": 30,
+   "n_points": 29080,
+   "gt_label": "wall",
+   "gt_purity": 0.9266506189821183,
+   "gt_dist_med": 0.005324129808104335,
+   "top3": [
+    [
+     "wall",
+     0.9266506189821183
+    ],
+    [
+     "wall",
+     0.0733493810178817
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.28760138154029846
+  },
+  {
+   "id": 31,
+   "n_points": 801,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005404576784647926,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2972910404205322
+  },
+  {
+   "id": 32,
+   "n_points": 22934,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9168047440481382,
+   "gt_dist_med": 0.005525114888366825,
+   "top3": [
+    [
+     "ceiling",
+     0.9168047440481382
+    ],
+    [
+     "vent",
+     0.06265806226563181
+    ],
+    [
+     "wall",
+     0.018487834655969305
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.350594699382782
+  },
+  {
+   "id": 33,
+   "n_points": 594,
+   "gt_label": "clock",
+   "gt_purity": 0.9478114478114478,
+   "gt_dist_med": 0.00568774529924047,
+   "top3": [
+    [
+     "clock",
+     0.9478114478114478
+    ],
+    [
+     "wall",
+     0.05218855218855219
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3424994647502899
+  },
+  {
+   "id": 34,
+   "n_points": 153,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005084110620660454,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3497324287891388
+  },
+  {
+   "id": 35,
+   "n_points": 31485,
+   "gt_label": "undefined",
+   "gt_purity": 0.9884707003334922,
+   "gt_dist_med": 0.005239321137517518,
+   "top3": [
+    [
+     "undefined",
+     0.9884707003334922
+    ],
+    [
+     "rug",
+     0.011497538510401778
+    ],
+    [
+     "wall",
+     3.176115610608226e-05
+    ]
+   ],
+   "clip_label": "pan",
+   "clip_score": 0.25171545147895813
+  },
+  {
+   "id": 36,
+   "n_points": 782,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9884910485933504,
+   "gt_dist_med": 0.005512764121296975,
+   "top3": [
+    [
+     "ceiling",
+     0.9884910485933504
+    ],
+    [
+     "wall",
+     0.011508951406649617
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3672577440738678
+  },
+  {
+   "id": 37,
+   "n_points": 965,
+   "gt_label": "wall",
+   "gt_purity": 0.9699481865284975,
+   "gt_dist_med": 0.00516368074804941,
+   "top3": [
+    [
+     "wall",
+     0.9699481865284975
+    ],
+    [
+     "tv-screen",
+     0.03005181347150259
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3171094059944153
+  },
+  {
+   "id": 38,
+   "n_points": 159,
+   "gt_label": "switch",
+   "gt_purity": 0.5534591194968553,
+   "gt_dist_med": 0.005458655375984816,
+   "top3": [
+    [
+     "switch",
+     0.5534591194968553
+    ],
+    [
+     "wall",
+     0.44654088050314467
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.32919830083847046
+  },
+  {
+   "id": 39,
+   "n_points": 1163,
+   "gt_label": "wall",
+   "gt_purity": 0.9742046431642304,
+   "gt_dist_med": 0.0053434445403105725,
+   "top3": [
+    [
+     "wall",
+     0.9742046431642304
+    ],
+    [
+     "wall",
+     0.025795356835769563
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3027667701244354
+  },
+  {
+   "id": 40,
+   "n_points": 749,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005431911414470192,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.31211578845977783
+  },
+  {
+   "id": 41,
+   "n_points": 278,
+   "gt_label": "wall",
+   "gt_purity": 0.960431654676259,
+   "gt_dist_med": 0.005080980653021745,
+   "top3": [
+    [
+     "wall",
+     0.960431654676259
+    ],
+    [
+     "wall",
+     0.039568345323741004
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3366066813468933
+  },
+  {
+   "id": 42,
+   "n_points": 1104,
+   "gt_label": "indoor-plant",
+   "gt_purity": 0.9891304347826086,
+   "gt_dist_med": 0.004920406853389563,
+   "top3": [
+    [
+     "indoor-plant",
+     0.9891304347826086
+    ],
+    [
+     "tv-screen",
+     0.010869565217391304
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.30348408222198486
+  },
+  {
+   "id": 43,
+   "n_points": 818,
+   "gt_label": "chair",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0051640110786902345,
+   "top3": [
+    [
+     "chair",
+     1.0
+    ]
+   ],
+   "clip_label": "chair",
+   "clip_score": 0.3217509686946869
+  },
+  {
+   "id": 44,
+   "n_points": 34741,
+   "gt_label": "plant-stand",
+   "gt_purity": 0.9612561526726346,
+   "gt_dist_med": 0.005396107007623372,
+   "top3": [
+    [
+     "plant-stand",
+     0.9612561526726346
+    ],
+    [
+     "indoor-plant",
+     0.025589361273423334
+    ],
+    [
+     "rug",
+     0.007656659278662099
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.33897775411605835
+  },
+  {
+   "id": 45,
+   "n_points": 101,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005328034006669042,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3512175977230072
+  },
+  {
+   "id": 46,
+   "n_points": 124,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0061869762919079425,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3541813790798187
+  },
+  {
+   "id": 47,
+   "n_points": 162,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.004895687691142502,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.351531058549881
+  },
+  {
+   "id": 48,
+   "n_points": 186,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005205261588724957,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3522316813468933
+  },
+  {
+   "id": 49,
+   "n_points": 364,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0052481452376533615,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3572959899902344
+  },
+  {
+   "id": 50,
+   "n_points": 1180,
+   "gt_label": "wall",
+   "gt_purity": 0.7601694915254237,
+   "gt_dist_med": 0.005146439270669724,
+   "top3": [
+    [
+     "wall",
+     0.7601694915254237
+    ],
+    [
+     "wall",
+     0.17288135593220338
+    ],
+    [
+     "door",
+     0.06694915254237288
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.326740026473999
+  },
+  {
+   "id": 51,
+   "n_points": 112,
+   "gt_label": "tv-screen",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.004932950578961962,
+   "top3": [
+    [
+     "tv-screen",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3539169728755951
+  },
+  {
+   "id": 52,
+   "n_points": 1704,
+   "gt_label": "indoor-plant",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005398046580413466,
+   "top3": [
+    [
+     "indoor-plant",
+     1.0
+    ]
+   ],
+   "clip_label": "vent",
+   "clip_score": 0.28987082839012146
+  },
+  {
+   "id": 53,
+   "n_points": 375,
+   "gt_label": "wall",
+   "gt_purity": 0.7626666666666667,
+   "gt_dist_med": 0.005530257892347367,
+   "top3": [
+    [
+     "wall",
+     0.7626666666666667
+    ],
+    [
+     "wall",
+     0.23733333333333334
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3024359941482544
+  },
+  {
+   "id": 54,
+   "n_points": 973,
+   "gt_label": "indoor-plant",
+   "gt_purity": 0.9969167523124358,
+   "gt_dist_med": 0.005296359156130701,
+   "top3": [
+    [
+     "indoor-plant",
+     0.9969167523124358
+    ],
+    [
+     "wall",
+     0.003083247687564234
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2839275896549225
+  },
+  {
+   "id": 55,
+   "n_points": 236,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005089854156692493,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.30150318145751953
+  },
+  {
+   "id": 56,
+   "n_points": 148043,
+   "gt_label": "undefined",
+   "gt_purity": 0.9948731111906676,
+   "gt_dist_med": 0.005327702828611508,
+   "top3": [
+    [
+     "undefined",
+     0.9948731111906676
+    ],
+    [
+     "blinds",
+     0.004903980600231014
+    ],
+    [
+     "rug",
+     0.00012158629587349622
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.32476291060447693
+  },
+  {
+   "id": 57,
+   "n_points": 350,
+   "gt_label": "undefined",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005081682897302515,
+   "top3": [
+    [
+     "undefined",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3236441910266876
+  },
+  {
+   "id": 58,
+   "n_points": 139,
+   "gt_label": "blinds",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005180097878973899,
+   "top3": [
+    [
+     "blinds",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.30354374647140503
+  },
+  {
+   "id": 59,
+   "n_points": 127,
+   "gt_label": "blinds",
+   "gt_purity": 0.7795275590551181,
+   "gt_dist_med": 0.004959478590652417,
+   "top3": [
+    [
+     "blinds",
+     0.7795275590551181
+    ],
+    [
+     "undefined",
+     0.2204724409448819
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.3098808825016022
+  },
+  {
+   "id": 60,
+   "n_points": 385,
+   "gt_label": "indoor-plant",
+   "gt_purity": 0.9766233766233766,
+   "gt_dist_med": 0.005140568728142208,
+   "top3": [
+    [
+     "indoor-plant",
+     0.9766233766233766
+    ],
+    [
+     "undefined",
+     0.023376623376623377
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3027750849723816
+  },
+  {
+   "id": 61,
+   "n_points": 1182,
+   "gt_label": "blinds",
+   "gt_purity": 0.9966159052453468,
+   "gt_dist_med": 0.005539348826764818,
+   "top3": [
+    [
+     "blinds",
+     0.9966159052453468
+    ],
+    [
+     "rug",
+     0.00338409475465313
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3346347212791443
+  },
+  {
+   "id": 62,
+   "n_points": 8203,
+   "gt_label": "blinds",
+   "gt_purity": 0.9451420212117518,
+   "gt_dist_med": 0.0053117427249811,
+   "top3": [
+    [
+     "blinds",
+     0.9451420212117518
+    ],
+    [
+     "undefined",
+     0.04632451542118737
+    ],
+    [
+     "wall",
+     0.008533463367060831
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.31161680817604065
+  },
+  {
+   "id": 63,
+   "n_points": 342,
+   "gt_label": "undefined",
+   "gt_purity": 0.8333333333333334,
+   "gt_dist_med": 0.005260776969932355,
+   "top3": [
+    [
+     "undefined",
+     0.8333333333333334
+    ],
+    [
+     "rug",
+     0.16666666666666666
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.2739134430885315
+  },
+  {
+   "id": 64,
+   "n_points": 107,
+   "gt_label": "indoor-plant",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005198642517187242,
+   "top3": [
+    [
+     "indoor-plant",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.2794250249862671
+  },
+  {
+   "id": 65,
+   "n_points": 109,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005217421428494793,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.30450716614723206
+  },
+  {
+   "id": 66,
+   "n_points": 210,
+   "gt_label": "indoor-plant",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.00500949518477712,
+   "top3": [
+    [
+     "indoor-plant",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2941817343235016
+  },
+  {
+   "id": 67,
+   "n_points": 989,
+   "gt_label": "wall",
+   "gt_purity": 0.9039433771486349,
+   "gt_dist_med": 0.0054097902791614355,
+   "top3": [
+    [
+     "wall",
+     0.9039433771486349
+    ],
+    [
+     "tv-screen",
+     0.09403437815975733
+    ],
+    [
+     "plant-stand",
+     0.0020222446916076846
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33375194668769836
+  },
+  {
+   "id": 68,
+   "n_points": 558,
+   "gt_label": "wall",
+   "gt_purity": 0.546594982078853,
+   "gt_dist_med": 0.00536848721988986,
+   "top3": [
+    [
+     "wall",
+     0.546594982078853
+    ],
+    [
+     "wall",
+     0.4390681003584229
+    ],
+    [
+     "indoor-plant",
+     0.014336917562724014
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3035796582698822
+  },
+  {
+   "id": 69,
+   "n_points": 256,
+   "gt_label": "undefined",
+   "gt_purity": 0.90234375,
+   "gt_dist_med": 0.005586990842250127,
+   "top3": [
+    [
+     "undefined",
+     0.90234375
+    ],
+    [
+     "blinds",
+     0.09765625
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3181828558444977
+  },
+  {
+   "id": 70,
+   "n_points": 198,
+   "gt_label": "undefined",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0058339122947763285,
+   "top3": [
+    [
+     "undefined",
+     1.0
+    ]
+   ],
+   "clip_label": "tv-screen",
+   "clip_score": 0.3154515027999878
+  },
+  {
+   "id": 71,
+   "n_points": 5520,
+   "gt_label": "wall",
+   "gt_purity": 0.7182971014492754,
+   "gt_dist_med": 0.00544858838410274,
+   "top3": [
+    [
+     "wall",
+     0.7182971014492754
+    ],
+    [
+     "pillar",
+     0.2563405797101449
+    ],
+    [
+     "wall-plug",
+     0.007608695652173913
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33046653866767883
+  },
+  {
+   "id": 72,
+   "n_points": 277,
+   "gt_label": "wall",
+   "gt_purity": 0.924187725631769,
+   "gt_dist_med": 0.0055555138535970045,
+   "top3": [
+    [
+     "wall",
+     0.924187725631769
+    ],
+    [
+     "undefined",
+     0.039711191335740074
+    ],
+    [
+     "pillar",
+     0.02888086642599278
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3155481815338135
+  },
+  {
+   "id": 73,
+   "n_points": 60,
+   "gt_label": "undefined",
+   "gt_purity": 0.75,
+   "gt_dist_med": 0.005030411491317214,
+   "top3": [
+    [
+     "undefined",
+     0.75
+    ],
+    [
+     "blinds",
+     0.13333333333333333
+    ],
+    [
+     "indoor-plant",
+     0.11666666666666667
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.3053809702396393
+  },
+  {
+   "id": 74,
+   "n_points": 896,
+   "gt_label": "blinds",
+   "gt_purity": 0.5111607142857143,
+   "gt_dist_med": 0.0053442830029743395,
+   "top3": [
+    [
+     "blinds",
+     0.5111607142857143
+    ],
+    [
+     "wall",
+     0.33705357142857145
+    ],
+    [
+     "plant-stand",
+     0.13058035714285715
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.33704712986946106
+  },
+  {
+   "id": 75,
+   "n_points": 435,
+   "gt_label": "undefined",
+   "gt_purity": 0.8298850574712644,
+   "gt_dist_med": 0.005285088556975335,
+   "top3": [
+    [
+     "undefined",
+     0.8298850574712644
+    ],
+    [
+     "blinds",
+     0.17011494252873563
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.3237650394439697
+  },
+  {
+   "id": 76,
+   "n_points": 535,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005436910924073304,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.3036463260650635
+  },
+  {
+   "id": 77,
+   "n_points": 195,
+   "gt_label": "blinds",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0053990765883862235,
+   "top3": [
+    [
+     "blinds",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.32609397172927856
+  },
+  {
+   "id": 78,
+   "n_points": 1293,
+   "gt_label": "tissue-paper",
+   "gt_purity": 0.802784222737819,
+   "gt_dist_med": 0.005158815107275549,
+   "top3": [
+    [
+     "tissue-paper",
+     0.802784222737819
+    ],
+    [
+     "anonymize_text",
+     0.065738592420727
+    ],
+    [
+     "table",
+     0.05877803557617943
+    ]
+   ],
+   "clip_label": "box",
+   "clip_score": 0.31992778182029724
+  },
+  {
+   "id": 79,
+   "n_points": 173,
+   "gt_label": "wall",
+   "gt_purity": 0.6416184971098265,
+   "gt_dist_med": 0.0052505306860655045,
+   "top3": [
+    [
+     "wall",
+     0.6416184971098265
+    ],
+    [
+     "pillar",
+     0.2023121387283237
+    ],
+    [
+     "rug",
+     0.15606936416184972
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3225573003292084
+  },
+  {
+   "id": 80,
+   "n_points": 126,
+   "gt_label": "undefined",
+   "gt_purity": 0.8174603174603174,
+   "gt_dist_med": 0.006744547243565318,
+   "top3": [
+    [
+     "undefined",
+     0.8174603174603174
+    ],
+    [
+     "table",
+     0.09523809523809523
+    ],
+    [
+     "desk-organizer",
+     0.0873015873015873
+    ]
+   ],
+   "clip_label": "tissue-paper",
+   "clip_score": 0.3288668990135193
+  },
+  {
+   "id": 81,
+   "n_points": 1610,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005516643445253244,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3054453134536743
+  },
+  {
+   "id": 82,
+   "n_points": 1551,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005360132945419149,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2832581698894501
+  },
+  {
+   "id": 83,
+   "n_points": 920,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005045885927424678,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2893410325050354
+  },
+  {
+   "id": 84,
+   "n_points": 367,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0051609288649886575,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.31230422854423523
+  },
+  {
+   "id": 85,
+   "n_points": 2281,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005491998495410367,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3016708791255951
+  },
+  {
+   "id": 86,
+   "n_points": 474,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005303670165368434,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.28721198439598083
+  },
+  {
+   "id": 87,
+   "n_points": 130,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005284934465922622,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.29918378591537476
+  },
+  {
+   "id": 88,
+   "n_points": 169,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005729970236968837,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2888411283493042
+  },
+  {
+   "id": 89,
+   "n_points": 824,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005432170845588476,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2956118881702423
+  },
+  {
+   "id": 90,
+   "n_points": 239,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005321024954091268,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.29802173376083374
+  },
+  {
+   "id": 91,
+   "n_points": 111,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005632216387849461,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.29563215374946594
+  },
+  {
+   "id": 92,
+   "n_points": 516,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005174795535690576,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "cloth",
+   "clip_score": 0.29949334263801575
+  },
+  {
+   "id": 93,
+   "n_points": 430,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005320923249397112,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.28648266196250916
+  },
+  {
+   "id": 94,
+   "n_points": 248,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005054281009115137,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3081299066543579
+  },
+  {
+   "id": 95,
+   "n_points": 237,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0048713027657360025,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2904558479785919
+  },
+  {
+   "id": 96,
+   "n_points": 616,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005012354484480891,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2937663495540619
+  },
+  {
+   "id": 97,
+   "n_points": 185,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005566073145459009,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3061825633049011
+  },
+  {
+   "id": 98,
+   "n_points": 242,
+   "gt_label": "wall",
+   "gt_purity": 0.49586776859504134,
+   "gt_dist_med": 0.005427876955012704,
+   "top3": [
+    [
+     "wall",
+     0.49586776859504134
+    ],
+    [
+     "wall",
+     0.30578512396694213
+    ],
+    [
+     "pillar",
+     0.19834710743801653
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2984122335910797
+  },
+  {
+   "id": 99,
+   "n_points": 108,
+   "gt_label": "pillar",
+   "gt_purity": 0.8240740740740741,
+   "gt_dist_med": 0.005060795308183691,
+   "top3": [
+    [
+     "pillar",
+     0.8240740740740741
+    ],
+    [
+     "wall",
+     0.17592592592592593
+    ]
+   ],
+   "clip_label": "book",
+   "clip_score": 0.32155662775039673
+  },
+  {
+   "id": 100,
+   "n_points": 999,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005199829556962578,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2882704734802246
+  },
+  {
+   "id": 101,
+   "n_points": 620,
+   "gt_label": "wall",
+   "gt_purity": 0.95,
+   "gt_dist_med": 0.005847885505864401,
+   "top3": [
+    [
+     "wall",
+     0.95
+    ],
+    [
+     "sofa",
+     0.05
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.3046222925186157
+  },
+  {
+   "id": 102,
+   "n_points": 70,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005688680042318548,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2998655438423157
+  },
+  {
+   "id": 103,
+   "n_points": 344,
+   "gt_label": "wall",
+   "gt_purity": 0.9418604651162791,
+   "gt_dist_med": 0.005539442116669305,
+   "top3": [
+    [
+     "wall",
+     0.9418604651162791
+    ],
+    [
+     "sofa",
+     0.05813953488372093
+    ]
+   ],
+   "clip_label": "bench",
+   "clip_score": 0.29959040880203247
+  },
+  {
+   "id": 104,
+   "n_points": 67,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005288221646759935,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2679736018180847
+  },
+  {
+   "id": 105,
+   "n_points": 234,
+   "gt_label": "undefined",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005533083066148399,
+   "top3": [
+    [
+     "undefined",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.31930720806121826
+  },
+  {
+   "id": 106,
+   "n_points": 213,
+   "gt_label": "undefined",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005423627917882887,
+   "top3": [
+    [
+     "undefined",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.31359612941741943
+  },
+  {
+   "id": 107,
+   "n_points": 164,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005392184829845266,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.3049733638763428
+  },
+  {
+   "id": 108,
+   "n_points": 188,
+   "gt_label": "wall",
+   "gt_purity": 0.6914893617021277,
+   "gt_dist_med": 0.005524836636494353,
+   "top3": [
+    [
+     "wall",
+     0.6914893617021277
+    ],
+    [
+     "pillar",
+     0.30851063829787234
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33110564947128296
+  },
+  {
+   "id": 109,
+   "n_points": 123,
+   "gt_label": "pillar",
+   "gt_purity": 0.5609756097560976,
+   "gt_dist_med": 0.0051985091192688244,
+   "top3": [
+    [
+     "pillar",
+     0.5609756097560976
+    ],
+    [
+     "wall",
+     0.43902439024390244
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3358169198036194
+  },
+  {
+   "id": 110,
+   "n_points": 85,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005102467160043388,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2799152731895447
+  },
+  {
+   "id": 111,
+   "n_points": 114,
+   "gt_label": "sofa",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005538932047545403,
+   "top3": [
+    [
+     "sofa",
+     1.0
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.30778205394744873
+  },
+  {
+   "id": 112,
+   "n_points": 166,
+   "gt_label": "undefined",
+   "gt_purity": 0.9819277108433735,
+   "gt_dist_med": 0.0058773110300326,
+   "top3": [
+    [
+     "undefined",
+     0.9819277108433735
+    ],
+    [
+     "rug",
+     0.018072289156626505
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.32074469327926636
+  },
+  {
+   "id": 113,
+   "n_points": 60,
+   "gt_label": "rug",
+   "gt_purity": 0.9333333333333333,
+   "gt_dist_med": 0.005528191556396717,
+   "top3": [
+    [
+     "rug",
+     0.9333333333333333
+    ],
+    [
+     "sofa",
+     0.06666666666666667
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.32930439710617065
+  },
+  {
+   "id": 114,
+   "n_points": 128,
+   "gt_label": "wall",
+   "gt_purity": 0.921875,
+   "gt_dist_med": 0.005453928105124163,
+   "top3": [
+    [
+     "wall",
+     0.921875
+    ],
+    [
+     "sofa",
+     0.078125
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.29995858669281006
+  },
+  {
+   "id": 115,
+   "n_points": 1672,
+   "gt_label": "rug",
+   "gt_purity": 0.9102870813397129,
+   "gt_dist_med": 0.0051802062758451,
+   "top3": [
+    [
+     "rug",
+     0.9102870813397129
+    ],
+    [
+     "sofa",
+     0.05562200956937799
+    ],
+    [
+     "sofa",
+     0.03409090909090909
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3253515064716339
+  },
+  {
+   "id": 116,
+   "n_points": 357,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.004877218127961425,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3133612275123596
+  },
+  {
+   "id": 117,
+   "n_points": 22,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.00510237781739911,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.28253039717674255
+  },
+  {
+   "id": 118,
+   "n_points": 12714,
+   "gt_label": "wall",
+   "gt_purity": 0.9386503067484663,
+   "gt_dist_med": 0.005506017912520601,
+   "top3": [
+    [
+     "wall",
+     0.9386503067484663
+    ],
+    [
+     "wall",
+     0.06134969325153374
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2746654152870178
+  },
+  {
+   "id": 119,
+   "n_points": 785,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.004966649007743258,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2992371618747711
+  },
+  {
+   "id": 120,
+   "n_points": 18112,
+   "gt_label": "wall",
+   "gt_purity": 0.8288979681978799,
+   "gt_dist_med": 0.00552629314570524,
+   "top3": [
+    [
+     "wall",
+     0.8288979681978799
+    ],
+    [
+     "wall",
+     0.16629858657243815
+    ],
+    [
+     "ceiling",
+     0.004803445229681979
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.28698572516441345
+  },
+  {
+   "id": 121,
+   "n_points": 124,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005767714664885769,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2825096845626831
+  },
+  {
+   "id": 122,
+   "n_points": 3375,
+   "gt_label": "wall",
+   "gt_purity": 0.9214814814814815,
+   "gt_dist_med": 0.005381214681562779,
+   "top3": [
+    [
+     "wall",
+     0.9214814814814815
+    ],
+    [
+     "wall",
+     0.07614814814814815
+    ],
+    [
+     "sofa",
+     0.0014814814814814814
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2720382511615753
+  },
+  {
+   "id": 123,
+   "n_points": 68,
+   "gt_label": "indoor-plant",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005440114809808954,
+   "top3": [
+    [
+     "indoor-plant",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.3065776824951172
+  },
+  {
+   "id": 124,
+   "n_points": 174,
+   "gt_label": "sofa",
+   "gt_purity": 0.9310344827586207,
+   "gt_dist_med": 0.005083300645386859,
+   "top3": [
+    [
+     "sofa",
+     0.9310344827586207
+    ],
+    [
+     "rug",
+     0.06896551724137931
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.3098123371601105
+  },
+  {
+   "id": 125,
+   "n_points": 307,
+   "gt_label": "rug",
+   "gt_purity": 0.7100977198697068,
+   "gt_dist_med": 0.004971358747289702,
+   "top3": [
+    [
+     "rug",
+     0.7100977198697068
+    ],
+    [
+     "table",
+     0.2899022801302932
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3411245346069336
+  },
+  {
+   "id": 126,
+   "n_points": 153,
+   "gt_label": "indoor-plant",
+   "gt_purity": 0.9869281045751634,
+   "gt_dist_med": 0.005391895649550164,
+   "top3": [
+    [
+     "indoor-plant",
+     0.9869281045751634
+    ],
+    [
+     "undefined",
+     0.013071895424836602
+    ]
+   ],
+   "clip_label": "logo",
+   "clip_score": 0.31470534205436707
+  },
+  {
+   "id": 127,
+   "n_points": 57,
+   "gt_label": "wall",
+   "gt_purity": 0.5087719298245614,
+   "gt_dist_med": 0.0054945932384301175,
+   "top3": [
+    [
+     "wall",
+     0.5087719298245614
+    ],
+    [
+     "blinds",
+     0.49122807017543857
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.32968005537986755
+  },
+  {
+   "id": 128,
+   "n_points": 1703,
+   "gt_label": "undefined",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0051458775354073704,
+   "top3": [
+    [
+     "undefined",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3283502459526062
+  },
+  {
+   "id": 129,
+   "n_points": 578,
+   "gt_label": "indoor-plant",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.004997602338149238,
+   "top3": [
+    [
+     "indoor-plant",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2956782579421997
+  },
+  {
+   "id": 130,
+   "n_points": 16,
+   "gt_label": "wall",
+   "gt_purity": 0.625,
+   "gt_dist_med": 0.004681716823333144,
+   "top3": [
+    [
+     "wall",
+     0.625
+    ],
+    [
+     "rug",
+     0.375
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3356814682483673
+  },
+  {
+   "id": 131,
+   "n_points": 244,
+   "gt_label": "blinds",
+   "gt_purity": 0.6147540983606558,
+   "gt_dist_med": 0.005862196033570608,
+   "top3": [
+    [
+     "blinds",
+     0.6147540983606558
+    ],
+    [
+     "door",
+     0.38524590163934425
+    ]
+   ],
+   "clip_label": "door",
+   "clip_score": 0.37134867906570435
+  },
+  {
+   "id": 132,
+   "n_points": 371,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005360301917147609,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.2968480885028839
+  },
+  {
+   "id": 133,
+   "n_points": 427,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005340100448425134,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2893798351287842
+  },
+  {
+   "id": 134,
+   "n_points": 2101,
+   "gt_label": "wall",
+   "gt_purity": 0.9995240361732508,
+   "gt_dist_med": 0.005294282103872776,
+   "top3": [
+    [
+     "wall",
+     0.9995240361732508
+    ],
+    [
+     "ceiling",
+     0.00047596382674916705
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2928955554962158
+  },
+  {
+   "id": 135,
+   "n_points": 387,
+   "gt_label": "wall",
+   "gt_purity": 0.9870801033591732,
+   "gt_dist_med": 0.005176798807613044,
+   "top3": [
+    [
+     "wall",
+     0.9870801033591732
+    ],
+    [
+     "tv-screen",
+     0.012919896640826873
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3259870707988739
+  },
+  {
+   "id": 136,
+   "n_points": 1888,
+   "gt_label": "wall",
+   "gt_purity": 0.941207627118644,
+   "gt_dist_med": 0.0054157285082263975,
+   "top3": [
+    [
+     "wall",
+     0.941207627118644
+    ],
+    [
+     "ceiling",
+     0.058792372881355935
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.3124125301837921
+  },
+  {
+   "id": 137,
+   "n_points": 736,
+   "gt_label": "sofa",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0054825310443023054,
+   "top3": [
+    [
+     "sofa",
+     1.0
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.31021010875701904
+  },
+  {
+   "id": 138,
+   "n_points": 2590,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005468637740589538,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2874651551246643
+  },
+  {
+   "id": 139,
+   "n_points": 218,
+   "gt_label": "desk-organizer",
+   "gt_purity": 0.9724770642201835,
+   "gt_dist_med": 0.00570192731495542,
+   "top3": [
+    [
+     "desk-organizer",
+     0.9724770642201835
+    ],
+    [
+     "table",
+     0.01834862385321101
+    ],
+    [
+     "undefined",
+     0.009174311926605505
+    ]
+   ],
+   "clip_label": "tissue-paper",
+   "clip_score": 0.3135118782520294
+  },
+  {
+   "id": 140,
+   "n_points": 177,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005419503666962413,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.29153239727020264
+  },
+  {
+   "id": 141,
+   "n_points": 305,
+   "gt_label": "chair",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005363608766250009,
+   "top3": [
+    [
+     "chair",
+     1.0
+    ]
+   ],
+   "clip_label": "chair",
+   "clip_score": 0.3210429549217224
+  },
+  {
+   "id": 142,
+   "n_points": 184,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005369441841799487,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2949312925338745
+  },
+  {
+   "id": 143,
+   "n_points": 1291,
+   "gt_label": "rug",
+   "gt_purity": 0.9938032532920217,
+   "gt_dist_med": 0.005481134693908043,
+   "top3": [
+    [
+     "rug",
+     0.9938032532920217
+    ],
+    [
+     "floor",
+     0.005422153369481022
+    ],
+    [
+     "chair",
+     0.000774593338497289
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.31558606028556824
+  },
+  {
+   "id": 144,
+   "n_points": 440,
+   "gt_label": "rug",
+   "gt_purity": 0.925,
+   "gt_dist_med": 0.005579885218969622,
+   "top3": [
+    [
+     "rug",
+     0.925
+    ],
+    [
+     "sofa",
+     0.07045454545454545
+    ],
+    [
+     "table",
+     0.004545454545454545
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.33794379234313965
+  },
+  {
+   "id": 145,
+   "n_points": 744,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0055564621119374765,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2856020927429199
+  },
+  {
+   "id": 146,
+   "n_points": 193,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0054491147671403475,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.27333229780197144
+  },
+  {
+   "id": 147,
+   "n_points": 183,
+   "gt_label": "door",
+   "gt_purity": 0.8032786885245902,
+   "gt_dist_med": 0.00577052966545393,
+   "top3": [
+    [
+     "door",
+     0.8032786885245902
+    ],
+    [
+     "wall",
+     0.15300546448087432
+    ],
+    [
+     "wall",
+     0.03825136612021858
+    ]
+   ],
+   "clip_label": "door",
+   "clip_score": 0.3662770092487335
+  },
+  {
+   "id": 148,
+   "n_points": 405,
+   "gt_label": "floor",
+   "gt_purity": 0.928395061728395,
+   "gt_dist_med": 0.005688474655247946,
+   "top3": [
+    [
+     "floor",
+     0.928395061728395
+    ],
+    [
+     "rug",
+     0.03950617283950617
+    ],
+    [
+     "door",
+     0.019753086419753086
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.29584917426109314
+  },
+  {
+   "id": 149,
+   "n_points": 581,
+   "gt_label": "sofa",
+   "gt_purity": 0.963855421686747,
+   "gt_dist_med": 0.005044227615471168,
+   "top3": [
+    [
+     "sofa",
+     0.963855421686747
+    ],
+    [
+     "rug",
+     0.03614457831325301
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.3179336488246918
+  },
+  {
+   "id": 150,
+   "n_points": 73,
+   "gt_label": "chair",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005120057291269241,
+   "top3": [
+    [
+     "chair",
+     1.0
+    ]
+   ],
+   "clip_label": "chair",
+   "clip_score": 0.33464351296424866
+  },
+  {
+   "id": 151,
+   "n_points": 121,
+   "gt_label": "rug",
+   "gt_purity": 0.9173553719008265,
+   "gt_dist_med": 0.0054530092612651345,
+   "top3": [
+    [
+     "rug",
+     0.9173553719008265
+    ],
+    [
+     "sofa",
+     0.08264462809917356
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3030509352684021
+  },
+  {
+   "id": 152,
+   "n_points": 317,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.00549601459688389,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.2886519432067871
+  },
+  {
+   "id": 153,
+   "n_points": 1539,
+   "gt_label": "sofa",
+   "gt_purity": 0.9655620532813515,
+   "gt_dist_med": 0.005449085369963208,
+   "top3": [
+    [
+     "sofa",
+     0.9655620532813515
+    ],
+    [
+     "wall",
+     0.03443794671864847
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.3204305171966553
+  },
+  {
+   "id": 154,
+   "n_points": 263,
+   "gt_label": "floor",
+   "gt_purity": 0.6615969581749049,
+   "gt_dist_med": 0.005564588992967304,
+   "top3": [
+    [
+     "floor",
+     0.6615969581749049
+    ],
+    [
+     "rug",
+     0.16730038022813687
+    ],
+    [
+     "sofa",
+     0.10646387832699619
+    ]
+   ],
+   "clip_label": "floor",
+   "clip_score": 0.3013334572315216
+  },
+  {
+   "id": 155,
+   "n_points": 296,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005126746274987191,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.2893799841403961
+  },
+  {
+   "id": 156,
+   "n_points": 144,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005130085007136855,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.30370593070983887
+  },
+  {
+   "id": 157,
+   "n_points": 109,
+   "gt_label": "sofa",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.00611290061155821,
+   "top3": [
+    [
+     "sofa",
+     1.0
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.29747316241264343
+  },
+  {
+   "id": 158,
+   "n_points": 291,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005408821390225138,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.29235026240348816
+  },
+  {
+   "id": 159,
+   "n_points": 237,
+   "gt_label": "table",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005428436240387894,
+   "top3": [
+    [
+     "table",
+     1.0
+    ]
+   ],
+   "clip_label": "desk",
+   "clip_score": 0.3128974437713623
+  },
+  {
+   "id": 160,
+   "n_points": 312,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005215629393346331,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.28630632162094116
+  },
+  {
+   "id": 161,
+   "n_points": 189,
+   "gt_label": "wall",
+   "gt_purity": 0.9153439153439153,
+   "gt_dist_med": 0.005271731218764632,
+   "top3": [
+    [
+     "wall",
+     0.9153439153439153
+    ],
+    [
+     "sofa",
+     0.08465608465608465
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.313821405172348
+  },
+  {
+   "id": 162,
+   "n_points": 192,
+   "gt_label": "sofa",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005401472585161214,
+   "top3": [
+    [
+     "sofa",
+     1.0
+    ]
+   ],
+   "clip_label": "mat",
+   "clip_score": 0.31065618991851807
+  },
+  {
+   "id": 163,
+   "n_points": 1358,
+   "gt_label": "wall",
+   "gt_purity": 0.9403534609720177,
+   "gt_dist_med": 0.0054428913112272445,
+   "top3": [
+    [
+     "wall",
+     0.9403534609720177
+    ],
+    [
+     "wall",
+     0.04491899852724595
+    ],
+    [
+     "ceiling",
+     0.014727540500736377
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.29393070936203003
+  },
+  {
+   "id": 164,
+   "n_points": 103,
+   "gt_label": "sofa",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005177836483476634,
+   "top3": [
+    [
+     "sofa",
+     1.0
+    ]
+   ],
+   "clip_label": "sofa",
+   "clip_score": 0.3060171604156494
+  },
+  {
+   "id": 165,
+   "n_points": 6781,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9988202330039817,
+   "gt_dist_med": 0.005452463749528509,
+   "top3": [
+    [
+     "ceiling",
+     0.9988202330039817
+    ],
+    [
+     "wall",
+     0.0008848252470137148
+    ],
+    [
+     "wall",
+     0.0002949417490045716
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.34509363770484924
+  },
+  {
+   "id": 166,
+   "n_points": 181,
+   "gt_label": "wall",
+   "gt_purity": 0.9392265193370166,
+   "gt_dist_med": 0.004780541679914242,
+   "top3": [
+    [
+     "wall",
+     0.9392265193370166
+    ],
+    [
+     "sofa",
+     0.06077348066298342
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.31869250535964966
+  },
+  {
+   "id": 167,
+   "n_points": 82,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0051943679176829245,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "picture",
+   "clip_score": 0.2892148792743683
+  },
+  {
+   "id": 168,
+   "n_points": 447,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005465951037281944,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3424609303474426
+  },
+  {
+   "id": 169,
+   "n_points": 554,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005424787442604497,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3397565186023712
+  },
+  {
+   "id": 170,
+   "n_points": 598,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005408303409857781,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3487248420715332
+  },
+  {
+   "id": 171,
+   "n_points": 722,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9916897506925207,
+   "gt_dist_med": 0.0054996970139724495,
+   "top3": [
+    [
+     "ceiling",
+     0.9916897506925207
+    ],
+    [
+     "wall",
+     0.008310249307479225
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3630007803440094
+  },
+  {
+   "id": 172,
+   "n_points": 428,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005362426734256309,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3531901240348816
+  },
+  {
+   "id": 173,
+   "n_points": 1152,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9982638888888888,
+   "gt_dist_med": 0.005742421337307435,
+   "top3": [
+    [
+     "ceiling",
+     0.9982638888888888
+    ],
+    [
+     "wall",
+     0.001736111111111111
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3515755236148834
+  },
+  {
+   "id": 174,
+   "n_points": 272,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005370397655027861,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3450215458869934
+  },
+  {
+   "id": 175,
+   "n_points": 129,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 0.9069767441860465,
+   "gt_dist_med": 0.0050492537189538896,
+   "top3": [
+    [
+     "anonymize_picture",
+     0.9069767441860465
+    ],
+    [
+     "tv-screen",
+     0.09302325581395349
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.34634241461753845
+  },
+  {
+   "id": 176,
+   "n_points": 1455,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005613038772660734,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.34257155656814575
+  },
+  {
+   "id": 177,
+   "n_points": 2641,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005543968152840929,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.3590746521949768
+  },
+  {
+   "id": 178,
+   "n_points": 586,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005362409086305487,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "ceiling",
+   "clip_score": 0.36676108837127686
+  },
+  {
+   "id": 179,
+   "n_points": 142,
+   "gt_label": "wall",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.0052340852215067984,
+   "top3": [
+    [
+     "wall",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3014610707759857
+  },
+  {
+   "id": 180,
+   "n_points": 339,
+   "gt_label": "blinds",
+   "gt_purity": 0.8643067846607669,
+   "gt_dist_med": 0.004853676523164934,
+   "top3": [
+    [
+     "blinds",
+     0.8643067846607669
+    ],
+    [
+     "door",
+     0.13569321533923304
+    ]
+   ],
+   "clip_label": "door",
+   "clip_score": 0.3609268367290497
+  },
+  {
+   "id": 181,
+   "n_points": 174,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005055574133398555,
+   "top3": [
+    [
+     "anonymize_picture",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3497190475463867
+  },
+  {
+   "id": 182,
+   "n_points": 1288,
+   "gt_label": "ceiling",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005645581794640405,
+   "top3": [
+    [
+     "ceiling",
+     1.0
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.32911524176597595
+  },
+  {
+   "id": 183,
+   "n_points": 203,
+   "gt_label": "blinds",
+   "gt_purity": 0.9556650246305419,
+   "gt_dist_med": 0.00567206705580268,
+   "top3": [
+    [
+     "blinds",
+     0.9556650246305419
+    ],
+    [
+     "wall",
+     0.04433497536945813
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3029078543186188
+  },
+  {
+   "id": 184,
+   "n_points": 177,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005075577907780026,
+   "top3": [
+    [
+     "anonymize_picture",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.3397364020347595
+  },
+  {
+   "id": 185,
+   "n_points": 270,
+   "gt_label": "ceiling",
+   "gt_purity": 0.9740740740740741,
+   "gt_dist_med": 0.005705341860005276,
+   "top3": [
+    [
+     "ceiling",
+     0.9740740740740741
+    ],
+    [
+     "wall",
+     0.025925925925925925
+    ]
+   ],
+   "clip_label": "wall",
+   "clip_score": 0.3296584486961365
+  },
+  {
+   "id": 186,
+   "n_points": 630,
+   "gt_label": "wall",
+   "gt_purity": 0.9793650793650793,
+   "gt_dist_med": 0.005202288287949869,
+   "top3": [
+    [
+     "wall",
+     0.9793650793650793
+    ],
+    [
+     "clock",
+     0.01904761904761905
+    ],
+    [
+     "tv-screen",
+     0.0015873015873015873
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.33490967750549316
+  },
+  {
+   "id": 187,
+   "n_points": 731,
+   "gt_label": "wall",
+   "gt_purity": 0.8481532147742818,
+   "gt_dist_med": 0.005327950847897048,
+   "top3": [
+    [
+     "wall",
+     0.8481532147742818
+    ],
+    [
+     "wall",
+     0.1518467852257182
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3084494471549988
+  },
+  {
+   "id": 188,
+   "n_points": 104,
+   "gt_label": "indoor-plant",
+   "gt_purity": 0.8461538461538461,
+   "gt_dist_med": 0.00559802376708453,
+   "top3": [
+    [
+     "indoor-plant",
+     0.8461538461538461
+    ],
+    [
+     "plant-stand",
+     0.15384615384615385
+    ]
+   ],
+   "clip_label": "pillar",
+   "clip_score": 0.3346898555755615
+  },
+  {
+   "id": 189,
+   "n_points": 29,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.006389544606615212,
+   "top3": [
+    [
+     "anonymize_picture",
+     1.0
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.346196711063385
+  },
+  {
+   "id": 190,
+   "n_points": 282,
+   "gt_label": "anonymize_picture",
+   "gt_purity": 0.8936170212765957,
+   "gt_dist_med": 0.0053454872257091765,
+   "top3": [
+    [
+     "anonymize_picture",
+     0.8936170212765957
+    ],
+    [
+     "tv-screen",
+     0.10638297872340426
+    ]
+   ],
+   "clip_label": "monitor",
+   "clip_score": 0.35008704662323
+  },
+  {
+   "id": 191,
+   "n_points": 156,
+   "gt_label": "blinds",
+   "gt_purity": 1.0,
+   "gt_dist_med": 0.005495564592345022,
+   "top3": [
+    [
+     "blinds",
+     1.0
+    ]
+   ],
+   "clip_label": "beam",
+   "clip_score": 0.30827057361602783
+  }
+ ],
+ "class_names": [
+  "anonymize_picture",
+  "beam",
+  "bench",
+  "bin",
+  "blinds",
+  "book",
+  "box",
+  "ceiling",
+  "chair",
+  "clock",
+  "cloth",
+  "desk",
+  "desk-organizer",
+  "door",
+  "floor",
+  "indoor-plant",
+  "logo",
+  "mat",
+  "monitor",
+  "pan",
+  "panel",
+  "picture",
+  "pillar",
+  "plant-stand",
+  "rug",
+  "sofa",
+  "switch",
+  "table",
+  "tissue-paper",
+  "tv-screen",
+  "undefined",
+  "vent",
+  "wall"
+ ],
+ "clip_gt_agreement": 19.791666666666664,
+ "random_baseline": 0.9900990099009901
+}

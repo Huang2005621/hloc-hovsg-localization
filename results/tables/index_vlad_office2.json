@@ -1,0 +1,12 @@
+{
+ "scene": "office2",
+ "n_frames": 1000,
+ "dim": 256,
+ "clusters": 64,
+ "kmeans_s": 1.131686314000035,
+ "encode_s": 12.640727720000086,
+ "ms_per_frame": 12.640727720000086,
+ "recall1": 1.0,
+ "limit": 0,
+ "fails": 0
+}

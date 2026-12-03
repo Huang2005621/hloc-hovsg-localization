@@ -1,0 +1,11 @@
+{
+ "scene": "office0",
+ "n_frames": 1000,
+ "n_points": 26698,
+ "visible_med": 5568.5,
+ "visible_min": 657,
+ "coverage": 0.999887632032362,
+ "seconds": 46.30373093100002,
+ "tol": 0.05,
+ "fails": 0
+}
